@@ -36,7 +36,6 @@ body{
     color: rgb(0, 0, 0);
     padding: 20px 30px;
     box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px; /*pesquisei um box shadow na internet*/
-    backdrop-filter: blur(15    px);
 }
 
 form{
